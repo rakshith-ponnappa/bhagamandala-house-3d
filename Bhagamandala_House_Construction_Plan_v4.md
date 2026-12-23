@@ -839,7 +839,7 @@ Bath 1 and Bath 2 share a wall → **single plumbing stack** for both GF bathroo
 
 ---
 
-*Prepared by: Owner with AI assistance*
+*Prepared by: Owner*
 *Date: April 2026 (v4 — Optimized Layout)*
 *Location: Bhagamandala–Talakaveri Road, Kodagu*
 *Note: This plan requires structural engineer's approval and Gram Panchayat building permission before construction.*
